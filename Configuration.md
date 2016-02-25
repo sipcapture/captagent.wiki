@@ -4,9 +4,11 @@ This section provides guidance to configure Captagent and its core modules on yo
 
 #### Basic Configuration
 
-Understanding of CaptAgent 6 configuration Paths and Structure is key. 
+Understanding of CaptAgent 6 configuration Paths and Structure is key. The following are the default locations, unless otherwise specified during configuration.
 
-The configuration files are by default stored in ```/usr/local/etc/captagent``` on the target system, unless otherwise specified during configuration.
+* Configuration: ```/usr/local/etc/captagent```
+* Capture Plans: ```/usr/local/etc/captagent/captureplans```
+* Modules: ```/usr/local/lib/captagent/modules```
 
 ##### Configuration tree
 The default directory should contains the following using default settings:
