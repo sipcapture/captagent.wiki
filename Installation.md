@@ -18,9 +18,10 @@ CentOS: *expat-devel, json-c-devel, libpcap-devel, flex-devel, automake*
   make && make install
 ```
   
-#### Configuration
+#### Basic Configuration
 
-The main configuration is stored in ```/usr/local/etc/captagent/captagent.xml``` - edit and validate the configuration and the module paths:
+The configuration files are by default stored in ```/usr/local/etc/captagent``` on the target system.
+To begin, edit and validate the configuration and the module paths in ```/usr/local/etc/captagent/captagent.xml``` to match your actual paths:
 
 <pre>
 <configuration name="core.conf" description="CORE Settings" serial="2014024212">
@@ -41,3 +42,5 @@ The main configuration is stored in ```/usr/local/etc/captagent/captagent.xml```
         </configuration>
 
 </pre>
+
+
