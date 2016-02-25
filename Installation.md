@@ -21,6 +21,8 @@ CentOS: *expat-devel, json-c-devel, libpcap-devel, flex-devel, automake*
 #### Basic Configuration
 
 The configuration files are by default stored in ```/usr/local/etc/captagent``` on the target system.
+
+##### Main Configuration
 To begin, edit and validate the configuration and the module paths in ```/usr/local/etc/captagent/captagent.xml``` to match your actual paths:
 
 ```
