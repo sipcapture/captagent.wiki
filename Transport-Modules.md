@@ -32,3 +32,36 @@ NOTE: Parameters such as ```capt-password``` and ```payload-compression``` are c
     </module>
 </document>
 ```
+
+
+
+#### JSON
+The *JSON* module is used to define a JSON API used by captagent to deliver messages and statistics.
+
+The critical parameters are:
+
+* capture-host: defines the IP/hostname of the JSON API
+* capture-port: defines the PORT for the JSON API
+* capture-proto: defines the transport protocol for HEP packets [udp|tcp]
+* capture-id: defines a unique delivery HEP-ID to be used for filtering
+* payload-send: defines if full packet payload should be included in API POST [true|false]
+
+##### Example JSON Configuration:
+
+```
+<?xml version="1.0"?>
+<document type="captagent_module/xml">
+    <module name="transport_json" description="JSON Protocol" serial="2014010402">
+	<profile name="jsonsocket" description="Transport JSON" enable="true" serial="2014010402">
+	    <settings>
+		<param name="capture-version" value="1"/>
+		<param name="capture-host" value="127.0.0.1"/>
+		<param name="capture-port" value="9061"/>
+		<param name="capture-proto" value="udp"/>
+		<param name="capture-id" value="2001"/>
+		<param name="payload-send" value="true"/>
+	    </settings>
+	</profile>
+    </module>
+</document>
+```
