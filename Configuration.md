@@ -4,7 +4,7 @@ This section provides guidance to configure Captagent and its core modules on yo
 
 #### Basic Configuration
 
-Understanding of CaptAgent 6 configuration Paths and Structure is key. The following are the default locations, unless otherwise specified during configuration.
+Understanding of CaptAgent 6 configuration Paths and Structure is key. The following are the default file locations, unless otherwise specified during configuration:
 
 * Configuration: ```/usr/local/etc/captagent```
 * Capture Plans: ```/usr/local/etc/captagent/captureplans```
