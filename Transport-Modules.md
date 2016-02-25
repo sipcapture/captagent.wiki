@@ -36,7 +36,7 @@ NOTE: Parameters such as ```capt-password``` and ```payload-compression``` are c
 
 
 #### JSON
-The *JSON* module is used to define a JSON collector used by captagent to deliver messages and statistics, such as [HOMER](http://github.com/sipcapture/homer/wiki).
+The *JSON* module is used to define a collector used by captagent to deliver JSON messages and statistics, such as [HOMER](http://github.com/sipcapture/homer/wiki).
 
 The critical parameters are:
 
