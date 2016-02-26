@@ -8,26 +8,40 @@ Understanding of CaptAgent 6 configuration logic and structure is key - read thi
 
 ##### Sockets, Pipes and Plans
 
-Captagent 6 features a fully modular design enabling users to design and program their packet capture and processing logic freely using functionality provided by specialized modules divided in the following categories:
+Captagent 6 features a fully modular design enabling users to design and program their packet capture and processing logic, leveraging functionality provided on-demand via specialized modules.
 
-###### socket modules:
-responsible for capturing ingress packets according to configuration _(ie: PCAP, RAW, etc)_
-###### protocol modules: 
-responsible for processing/dissecting/parsing protocol data _(ie: SIP, RTCP, etc)_
-###### transport modules: 
-responsible for providing egress transport for captagent generated data _(ie: HEP, JSON)_
-###### function modules: 
-responsible for providing additional functionality _(ie: database, etc)_
+Core module types can divided in the following categories:
 
-Core modules can be concatenated to create multiple independent capture chains:
+| type  | description  |
+|:--|:--|
+| socket modules | responsible for capturing ingress packets according to configuration _(ie: PCAP, RAW, etc)_ |
+| protocol modules | responsible for processing/dissecting/parsing protocol data _(ie: SIP, RTCP, etc)_ |
+| transport modules | responsible for providing egress transport for captagent generated data _(ie: HEP, JSON)_|
+| function modules | responsible for providing additional functionality _(ie: database, etc)_ |
+
+Core modules can be easily concatenated to create multiple, independent capture chains:
 
 <img src="http://i.imgur.com/GalHujZ.png">
 
-The above diagram could also be represented horizontally:
+In the above example:
 
 ```SOCKET``` -> ```PROFILE``` -> ```CAPTURE PLAN``` <--> ```MODULES (functions)```
 
-For each chain the logic and functionality is managed using a "capture plans" which defines the behavior of the packet processing pipe. An example follows:
+###### SOCKET
+For each chain, the logic and functionality is managed using a "capture-plan" which defines the behavior of the packet processing pipe. Capture plans are defined within the socket configuration alongside the general capture settings. An example for PCAP socket follows:
+```
+            <settings>
+		<param name="dev" value="any"/>
+		<param name="promisc" value="true"/>
+		<param name="reasm" value="false"/>
+		<param name="capture-plan" value="sip_capture_plan.cfg"/>
+		<param name="filter">
+		    <value>portrange 5060-5091</value>
+		</param>
+	    </settings>
+```
+
+In the above example, packets captured by the socket would be processed by *capture-plan* in  ```sip_capture_plan.cfg```:
 
 ```
 # PCAP socket module
@@ -46,12 +60,12 @@ capture[pcap] {
 }
 ```
 
-As displayed in the example
+The capture-plan can access all functions provided by the loaded modules globally.
 
 
 #### Basic Configuration
 
-The following are the default file locations, unless otherwise specified during configuration:
+The following are the default file locations _(unless otherwise specified during configuration)_:
 
 * Configuration: ```/usr/local/etc/captagent```
 * Capture Plans: ```/usr/local/etc/captagent/captureplans```
@@ -59,10 +73,13 @@ The following are the default file locations, unless otherwise specified during 
 
 
 ##### Configuration tree
-The default directory should contains the following using default settings:
+The default directory should contains the following using default profiles and plans:
 ```
 captagent.xml
 captureplans/
+    sip_capture_plan.cfg
+    rtcp_capture_plan.cfg
+    rtcpxr_capture_plan.cfg
 protocol_rtcp.xml
 protocol_sip.xml
 socket_pcap.xml
