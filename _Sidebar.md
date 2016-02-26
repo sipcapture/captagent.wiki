@@ -2,7 +2,7 @@
 * [About CaptAgent 6](https://github.com/sipcapture/captagent/wiki/About)
 * [Installation](https://github.com/sipcapture/captagent/wiki/Installation)
 * [Configuration](https://github.com/sipcapture/captagent/wiki/Configuration)
+    * [Socket Modules](https://github.com/sipcapture/captagent/wiki/Socket-Modules)
     * [Transport Modules](https://github.com/sipcapture/captagent/wiki/Transport-Modules)
     * [Protocol Modules](https://github.com/sipcapture/captagent/wiki/Protocol-Modules)
-    * [Socket Modules](https://github.com/sipcapture/captagent/wiki/Socket-Modules)
 * [FAQ](https://github.com/sipcapture/captagent/wiki/FAQ)
