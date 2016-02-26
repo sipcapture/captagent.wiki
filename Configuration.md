@@ -10,6 +10,12 @@ Understanding of CaptAgent 6 configuration Paths and Structure is key. The follo
 * Capture Plans: ```/usr/local/etc/captagent/captureplans```
 * Modules: ```/usr/local/lib/captagent/modules```
 
+#### Configuration Logic
+
+<img src="http://i.imgur.com/GalHujZ.png">
+
+SOCKET > PROFILE > CAPTURE PLAN <--> MODULES (functions)
+
 ##### Configuration tree
 The default directory should contains the following using default settings:
 ```
