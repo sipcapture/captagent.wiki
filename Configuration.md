@@ -14,7 +14,7 @@ Core module types include:
 
 | type  | description  |
 |:--|:--|
-| socket  | responsible for capturing ingress packets according to configuration _(ie: PCAP, RAW)_ |
+| socket  | responsible for capturing ingress packets according to settings _(ie: PCAP, RAW)_ |
 | protocol  | responsible for processing/dissecting/parsing protocol data _(ie: SIP, RTCP)_ |
 | transport  | responsible for providing egress transport for generated data _(ie: HEP, JSON)_|
 | function  | responsible for providing additional functionality _(ie: database, etc)_ |
