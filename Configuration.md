@@ -2,19 +2,57 @@
 
 This section provides guidance to configure Captagent and its core modules on your system.
 
+#### Configuration Logic
+
+Understanding of CaptAgent 6 configuration logic and structure is key - read this section carefully!
+
+##### Sockets, Pipes and Plans
+
+Captagent 6 features a fully modular design enabling users to design and program their packet capture and processing logic freely using functionality provided by specialized modules divided in the following categories:
+
+* socket modules: responsible for capturing ingress packets according to configuration _(ie: PCAP, RAW, etc)_
+* protocol modules: responsible for processing/dissecting/parsing protocol data _(ie: SIP, RTCP, etc)_
+* transport modules: responsible for providing egress transport for captagent generated data _(ie: HEP, JSON)_
+* function modules: responsible for providing additional functionality _(ie: database, etc)_
+
+Core modules can be concatenated to create multiple independent capture chains:
+
+<img src="http://i.imgur.com/GalHujZ.png">
+
+The above diagram could also be represented horizontally:
+
+```SOCKET``` -> ```PROFILE``` -> ```CAPTURE PLAN``` <--> ```MODULES (functions)```
+
+For each chain the logic and functionality is managed using a "capture plans" which defines the behavior of the packet processing pipe. An example follows:
+
+```
+# PCAP socket module
+capture[pcap] {
+        # PROTO SIP module
+	# Ie: check source/destination IP/port, message size, etc.
+	if(msg_check("size", "100")) {
+	    # Parse SIP Protocol
+	    if(parse_sip()) {
+		# use HEP TRANSPORT module (transport_hep.xml)	
+		if(!send_hep("hepsocket")) {
+		    clog("ERROR", "Error sending HEP!");
+		}
+            }
+       }
+}
+```
+
+As displayed in the example
+
+
 #### Basic Configuration
 
-Understanding of CaptAgent 6 configuration Paths and Structure is key. The following are the default file locations, unless otherwise specified during configuration:
+The following are the default file locations, unless otherwise specified during configuration:
 
 * Configuration: ```/usr/local/etc/captagent```
 * Capture Plans: ```/usr/local/etc/captagent/captureplans```
 * Modules: ```/usr/local/lib/captagent/modules```
 
-#### Configuration Logic
-
-<img src="http://i.imgur.com/GalHujZ.png">
-
-SOCKET > PROFILE > CAPTURE PLAN <--> MODULES (functions)
 
 ##### Configuration tree
 The default directory should contains the following using default settings:
