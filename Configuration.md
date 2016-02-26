@@ -8,9 +8,9 @@ Understanding of CaptAgent 6 configuration logic and structure is key - read thi
 
 ##### Sockets, Pipes and Plans
 
-Captagent 6 features a fully modular design enabling users to design and program their packet capture and processing logic, leveraging functionality provided on-demand via specialized modules.
+Captagent 6 features a fully modular design enabling users to design and program their packet capture and processing logic, leveraging specialized functionality provided on-demand via loadable dynamic modules.
 
-Core module types can divided in the following categories:
+Core module types include:
 
 | type  | description  |
 |:--|:--|
@@ -27,7 +27,10 @@ In the above example:
 
 ```SOCKET``` -> ```PROFILE``` -> ```CAPTURE PLAN``` <--> ```MODULES (functions)```
 
-###### SOCKET
+-------------
+
+
+###### CAPTURE CHAINS
 For each chain, the logic and functionality is managed using a "capture-plan" which defines the behavior of the packet processing pipe. Capture plans are defined within the socket configuration alongside the general capture settings. An example for PCAP socket follows:
 ```
             <settings>
@@ -62,6 +65,7 @@ capture[pcap] {
 
 The capture-plan can access all functions provided by the loaded modules globally.
 
+-------------
 
 #### Basic Configuration
 
