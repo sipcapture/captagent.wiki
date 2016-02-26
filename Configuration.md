@@ -14,9 +14,9 @@ Core module types include:
 
 | type  | description  |
 |:--|:--|
-| socket  | responsible for capturing ingress packets according to configuration _(ie: PCAP, RAW, etc)_ |
-| protocol  | responsible for processing/dissecting/parsing protocol data _(ie: SIP, RTCP, etc)_ |
-| transport  | responsible for providing egress transport for captagent generated data _(ie: HEP, JSON)_|
+| socket  | responsible for capturing ingress packets according to configuration _(ie: PCAP, RAW)_ |
+| protocol  | responsible for processing/dissecting/parsing protocol data _(ie: SIP, RTCP)_ |
+| transport  | responsible for providing egress transport for generated data _(ie: HEP, JSON)_|
 | function  | responsible for providing additional functionality _(ie: database, etc)_ |
 
 Core modules are loaded via the main ```captagent.xml``` configuration file and can be easily concatenated to create multiple, independent capture chains:
