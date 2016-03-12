@@ -5,4 +5,3 @@
     * [Socket Modules](https://github.com/sipcapture/captagent/wiki/Socket-Modules)
     * [Transport Modules](https://github.com/sipcapture/captagent/wiki/Transport-Modules)
     * [Protocol Modules](https://github.com/sipcapture/captagent/wiki/Protocol-Modules)
-* [FAQ](https://github.com/sipcapture/captagent/wiki/FAQ)
