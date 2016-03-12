@@ -7,9 +7,8 @@ Get started [Installing](https://github.com/sipcapture/captagent/wiki/Installati
 
 ### Support
 
-If you have any questions now answered here, please contact us at support@sipcapture.org.
+If you have any questions now answered here, please use the mailing-list or open an [Issue](https://github.com/sipcapture/captagent/issues) on our tracker. For professional support please contact support@sipcapture.org.
 
-If you have an issue, please open an [Issue](https://github.com/sipcapture/captagent/issues) on our tracker
 
 Please try not post general questions as comments to this page, unless related to this page and its contents. 
 
