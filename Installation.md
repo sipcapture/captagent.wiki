@@ -11,7 +11,7 @@ CentOS: *expat-devel, json-c-devel, libpcap-devel, flex-devel, automake*
 #### Clone & Compile
 ```
   cd /usr/src
-  git clone -b captagent6 https://github.com/sipcapture/captagent.git captagent
+  git clone https://github.com/sipcapture/captagent.git captagent
   cd captagent
   ./build.sh
   ./configure
