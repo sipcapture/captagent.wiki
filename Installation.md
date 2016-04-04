@@ -3,9 +3,9 @@
 This section provides guidance to download the latest code from our repository and compile it on your system.
 
 #### Requirements
-Debian: *libexpat, libpcap, libjson0-dev, libtool, automake*
+Debian: *libexpat libpcap-dev libjson0-dev libtool flex automake*
 
-CentOS: *expat-devel, json-c-devel, libpcap-devel, flex-devel, automake*
+CentOS: *expat-devel json-c-devel libpcap-devel flex-devel automake*
 
 
 #### Clone & Compile
