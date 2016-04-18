@@ -3,9 +3,15 @@
 This section provides guidance to download the latest code from our repository and compile it on your system.
 
 #### Requirements
-Debian: *libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison*
+Debian:
+```
+apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison
+```
 
-CentOS: *json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison*
+CentOS:
+```
+yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison
+```
 
 
 #### Clone & Compile
