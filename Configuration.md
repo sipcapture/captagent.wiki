@@ -120,3 +120,4 @@ To begin, edit and validate the configuration and the module paths in ```/usr/lo
 
 * Configure [Socket Modules](https://github.com/sipcapture/captagent/wiki/Socket-Modules)
 * Configure [Transport Modules](https://github.com/sipcapture/captagent/wiki/Transport-Modules)
+* Configure [Capture Plans](https://github.com/sipcapture/captagent/wiki/Capture-Plans)
