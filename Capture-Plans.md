@@ -2,6 +2,8 @@
 Capture Plans are pipelines defined by capture sockets and utilized to handle and process  
 Protocol modules are loaded at startup by the ```captagent.xml``` general configuration.
 
+
+##### Configuration Chain
 ```socket_pcap``` -> ```{profile}``` -> ```capture_plan```
 
 ##### Example Pointer
