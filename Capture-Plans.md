@@ -5,7 +5,7 @@ Protocol modules are loaded at startup by the ```captagent.xml``` general config
 ```socket_pcap``` -> ```{profile}``` -> ```capture_plan```
 
 ##### Example Pointer
-```/usr/local/etc/captagent/socket_pcap.xml
+```/usr/local/etc/captagent/socket_pcap.xml```
 ```
         <profile name="socketspcap_sip" description="HEP Socket" enable="true" serial="2014010402">
 	    <settings>
