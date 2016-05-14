@@ -5,7 +5,7 @@ Protocol modules are loaded at startup by the ```captagent.xml``` general config
 ```socket_pcap``` -> ```{profile}``` -> ```capture_plan```
 
 ##### Example Pointer
-```/usr/local/etc/captagent/socket_pcap.xml```
+/usr/local/etc/captagent/socket_pcap.xml
 ```
         <profile name="socketspcap_sip" description="HEP Socket" enable="true" serial="2014010402">
 	    <settings>
@@ -22,7 +22,7 @@ Protocol modules are loaded at startup by the ```captagent.xml``` general config
 ```
 
 ##### Example Capture Plan
-```/usr/local/etc/captagent/captureplans/sip_capture_plan.cfg```
+/usr/local/etc/captagent/captureplans/sip_capture_plan.cfg
 ```
 capture[pcap] {
 	# here we can check source/destination IP/port, message size
