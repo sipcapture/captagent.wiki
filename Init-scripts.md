@@ -14,6 +14,7 @@ Just copy the init file to ```/etc/init.d/captagent``` and change the permisions
 
 then edit the file updating the $DAEMON and $CFGFILE values:
 
+```
   DAEMON=/usr/local/captagent/bin/captagent
   CFGFILE=/usr/local/captagent/etc/captagent/captagent.xml
 ```
