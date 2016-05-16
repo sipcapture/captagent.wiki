@@ -6,3 +6,4 @@
     * [Transport Modules](https://github.com/sipcapture/captagent/wiki/Transport-Modules)
     * [Protocol Modules](https://github.com/sipcapture/captagent/wiki/Protocol-Modules)
     * [Capture Plans](https://github.com/sipcapture/captagent/wiki/Capture-Plans)
+* [Init](https://github.com/sipcapture/captagent/wiki/Init-scripts)
