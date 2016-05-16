@@ -1,7 +1,10 @@
-The init.d script can be used to start/stop captagent in a nicer way. A sample of init.d script for captagent is provided at:
+The init.d script can be used to start/stop captagent in a nicer way. 
+
+A sample of init.d script for captagent is provided at:
 ```
 /usr/src/captagent/init/deb/debian/captagent.init
 ```
+
 Just copy the init file to ```/etc/init.d/captagent``` and change the permisions:
 
 ```
@@ -14,13 +17,16 @@ then edit the file updating the $DAEMON and $CFGFILE values:
   DAEMON=/usr/local/captagent/bin/captagent
   CFGFILE=/usr/local/captagent/etc/captagent/captagent.xml
 ```
+
 You need also setup a configuration file in the /etc/default/ directory. This file can be found at:
 ```
-  /usr/src/captagent/init/deb/debian/captagent.default
+  cp /usr/src/captagent/init/deb/debian/captagent.default /etc/default/captagent
 ```
-You need to rename the file to 'captagent' after you've copied it, edit to reflect your paths:
+
+Once installed and before using, edit the default file to reflect your captagent path:
 ```
    RUN_CAPTAGENT=yes
    CFGFILE=/usr/local/captagent/etc/captagent/captagent.xml
 ```
+
 
