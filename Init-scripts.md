@@ -30,4 +30,8 @@ Once installed and before using, edit the default file to reflect your captagent
    CFGFILE=/usr/local/captagent/etc/captagent/captagent.xml
 ```
 
+To execute automatically at startup:
+```
+   update-rc.d captagent defaults
+```
 
