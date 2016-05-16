@@ -1,4 +1,8 @@
+# Captagent Init Scripts
+
 The init.d script can be used to start/stop captagent in a nicer way. 
+
+### Installation & Configuration
 
 A sample of init.d script for captagent is provided at:
 ```
@@ -30,8 +34,14 @@ Once installed and before using, edit the default file to reflect your captagent
    CFGFILE=/usr/local/captagent/etc/captagent/captagent.xml
 ```
 
+
+### Automatic Startup
 To execute automatically at startup:
 ```
    update-rc.d captagent defaults
 ```
 
+To exclude the script from startup:
+```
+   update-rc.d -f  captagent remove
+```
