@@ -19,7 +19,7 @@ then edit the file updating the $DAEMON and $CFGFILE values:
   CFGFILE=/usr/local/captagent/etc/captagent/captagent.xml
 ```
 
-You need also setup a configuration file in the /etc/default/ directory. This file can be found at:
+You need also setup a configuration file in the /etc/default/ directory:
 ```
   cp /usr/src/captagent/init/deb/debian/captagent.default /etc/default/captagent
 ```
