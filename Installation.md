@@ -39,6 +39,9 @@ To compile and enable SSL features, please install the additional requirements a
   make && make install
 ```
 
+--------------
+
+
 Congratulations! You just installed your first basic instance of CaptAgent 6!
   
 #### Next: [Configure CaptAgent 6](https://github.com/sipcapture/captagent/wiki/Configuration)
