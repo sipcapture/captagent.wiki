@@ -24,6 +24,21 @@ yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtoo
   make && make install
 ```
 
+--------------
+
+#### SSL Support
+
+To compile and enable SSL features, please install the additional requirements and reconfigure:
+* Debian
+    apt-get -y install openssl libssl-dev
+* CentOS
+    yum -y install openssl-devel
+
+```
+./configure --enable-ssl 
+  make && make install
+```
+
 Congratulations! You just installed your first basic instance of CaptAgent 6!
   
 #### Next: [Configure CaptAgent 6](https://github.com/sipcapture/captagent/wiki/Configuration)
