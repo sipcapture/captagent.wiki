@@ -21,14 +21,14 @@ apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex biso
 
 CentOS 7:
 ```
-yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison libuv-devel
+yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison libuv-devel flex
 ```
 
 CentOS 6:
 ```
 rpm -i https://github.com/sipcapture/captagent/raw/master/dependency/centos/6/libuv-1.8.0-1.el6.x86_64.rpm
 rpm -i https://github.com/sipcapture/captagent/raw/master/dependency/centos/6/libuv-devel-1.8.0-1.el6.x86_64.rpm
-yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison 
+yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison flex
 ```
 
 #### Clone & Compile
