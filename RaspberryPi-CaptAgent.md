@@ -13,7 +13,7 @@ dpkg -i libuv0.10-dev_0.10.28-6_armhf.deb
 ### Compile CaptAgent
 ```
 apt-get update
-apt-get install -f libexpat-dev libpcap-dev m4 autoconf chkconfig libjson0-dev libtool automake flex bison libuv-dev chkconfig openssl libssl-dev -y
+apt-get install -f git libexpat-dev libpcap-dev m4 autoconf chkconfig libjson0-dev libtool automake flex bison libuv-dev chkconfig openssl libssl-dev -y
 cd /usr/src
 git clone https://github.com/sipcapture/captagent.git captagent
 cd captagent
