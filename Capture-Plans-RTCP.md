@@ -13,7 +13,7 @@ In order for captagent to correlate SIP SDP Sessions to RTCP packets, the follow
 This will produce a match for the ```is_rtcp_exist()``` function in the ```rtcp_capture_plan.cfg``` scope to inject a correlation ID and return results in HOMER.
 
 ## NAT
-When the SDP details are reporting masqueraded or private IP ranges, the ```nat-mode``` switch can be enabled to force Captagent to use the received address for matching media sessions. Settings should be applied in file ```database_hash.xml``` with module ```database_hash``` loaded:
+When the SDP details are reporting masqueraded or private IP ranges, the ```nat-mode``` switch can be enabled to force Captagent to use the received address for matching media sessions. Settings enabled by module ```database_hash``` should be applied in file ```database_hash.xml``` :
 
 ```
 <?xml version="1.0"?>
