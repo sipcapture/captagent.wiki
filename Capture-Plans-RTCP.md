@@ -5,7 +5,7 @@ In order for captagent to correlate SIP SDP Sessions to RTCP packets, the follow
 			#Activate it for RTCP checks
 			if(!check_rtcp_ipport())
 			{
-				clog("ERROR", "ALREADY EXIST");
+				clog("ERROR", "SDP SESSION ALREADY EXISTS!");
 			}
 		 }
 ```
