@@ -28,6 +28,11 @@ You need also setup a configuration file in the /etc/default/ directory:
   cp /usr/src/captagent/init/deb/debian/captagent.default /etc/default/captagent
 ```
 
+When using systemd _(we all wish we were not)_ the service file might be required:
+```
+  cp /usr/src/captagent/init/deb/debian/captagent.service /etc/systemd/system/captagent.service
+```
+
 Once installed and before using, edit the default file to reflect your captagent path:
 ```
    RUN_CAPTAGENT=yes
