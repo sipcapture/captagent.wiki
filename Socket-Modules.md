@@ -31,7 +31,7 @@ When capturing ERSPAN Encapsulated traffic
 When capturing GRE Encapsulated traffic
 ```
                 <param name="filter">
-                    <value>proto GRE and len > 250</value>
+                    <value>proto GRE and len > 50</value>
                 </param>
                 <param name="erspan" value="false"/>
 ```
