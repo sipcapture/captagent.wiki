@@ -18,4 +18,20 @@ Within each socket, multiple profiles can be defined and configured as pipelines
 	    </settings>
 	</profile>
 ```
+### ERSPAN Example
+When capturing ERSPAN Encapsulated traffic
+```
+                <param name="filter">
+                    <value>portrange 5060-5091</value>
+                </param>
+                <param name="erspan" value="true"/>
+```
 
+### GRE Example
+When capturing GRE Encapsulated traffic
+```
+                <param name="filter">
+                    <value>proto GRE and len > 250</value>
+                </param>
+                <param name="erspan" value="false"/>
+```
