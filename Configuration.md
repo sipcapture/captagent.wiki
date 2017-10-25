@@ -84,13 +84,15 @@ captureplans/
     sip_capture_plan.cfg
     rtcp_capture_plan.cfg
     rtcpxr_capture_plan.cfg
+    tzsp_capture_plan.cfg
 protocol_rtcp.xml
 protocol_sip.xml
+protocol_rtcpxr.xml
 socket_pcap.xml
-socket_raw.xml
-socket_rtcpxr.xml
+socket_tzsp.xml
+socket_collector.xml
 transport_hep.xml
-transport_json.xml
+output_json.xml
 
 ```
 
