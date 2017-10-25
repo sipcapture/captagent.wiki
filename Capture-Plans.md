@@ -1,9 +1,14 @@
 ### Capture Plans
-Capture Plans are pipelines defined by capture sockets and utilized to handle and process  
-Protocol modules are loaded at startup by the ```captagent.xml``` general configuration.
+Capture Plans are pipelines attached to capture sockets and utilized to define processing logic, 
+using global functions and methods exported by the loaded modules as defined in ```captagent.xml```.
 
+The socket is defined in each capture plan, supporting the following `capture[...]` types:
 
-##### Configuration Chain
+* pcap
+* tzsp
+* collector
+
+##### Example Configuration Chain
 ```socket_pcap``` -> ```{profile}``` -> ```capture_plan```
 
 ##### Example Pointer
@@ -40,8 +45,3 @@ capture[pcap] {
 	drop;
 }
 ```
-Users can put in `capture[...]` these socket types:
-
-* pcap
-* tzsp
-* collector
