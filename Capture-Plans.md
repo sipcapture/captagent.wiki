@@ -40,3 +40,8 @@ capture[pcap] {
 	drop;
 }
 ```
+Users can put in `capture[...]` these socket types:
+
+*** pcap**
+*** tzsp**
+*** collector**
