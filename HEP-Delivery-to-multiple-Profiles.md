@@ -4,9 +4,9 @@ CaptAgent 6.x can selectively send or fork HEP traffic to multiple destinations 
 
 
 ### HEP Transport
-In our configuration directory, edit ```trasport_hep.xml``` and add/clone a second _"profile"_ with name ```homersocket``` and custom HEP parameters:
+In our configuration directory, edit ```trasport_hep.xml``` and add/clone a second _"profile"_ with a unique name (in this example ```homersocket```) and custom HEP and IP target parameters:
 
-```
+```xml
 <?xml version="1.0"?>
 <document type="captagent_module/xml">
     <module name="transport_hep" description="HEP Protocol" serial="2014010402">
