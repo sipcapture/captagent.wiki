@@ -36,6 +36,11 @@ capture[pcap] {
 	if(msg_check("size", "100")) {
 	    #Do parsing
 	    if(parse_sip()) {
+                # Drop unwanted methods
+                if(sip_check("rmethod","OPTIONS") || sip_check("rmethod","NOTIFY")) {
+                  drop;
+                } 
+
 		#Multiple profiles can be defined in transport_hep.xml	
 		if(!send_hep("hepsocket")) {
 		    clog("ERROR", "Error sending HEP!!!!");
