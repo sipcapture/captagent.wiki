@@ -24,10 +24,14 @@ Protocol modules are loaded at startup by the ```captagent.xml``` general config
 | Function | Description |
 | ---| --- |
 | `sip_check("method", "INVITE")` | only INVITE requests |
-| `sip_check("rmethod", "REGISTER")` | REGISTER requests and answers |
+| `sip_check("rmethod", "REGISTER")` | REGISTER requests and answers (CSeq) |
 | `sip_check("response", "200")` | only 200 responses                |
 | `sip_check("response_gt", "400")` | only responses >= 400          |
 | `sip_check("response_lt", "199")` | only responses <= 199          |
+| `sip_check("from_user_suffix", "tail")` |  check if from_user has "tail" as suffix   |
+| `sip_check("to_user_suffix", "tail")` |  check if to_user has "tail" as suffix   |
+| `sip_check("from_user_prefix", "head")` |  check if from_user has "head" as prefix   |
+| `sip_check("to_user_prefix", "head")` |  check if to_user has "head" as prefix   |
 | `msg_check("size", "100")` | only packets > 100 bytes              |
 | `msg_check("src_ip", "10.0.0.1")` | only packets from 10.0.0.1     |
 | `msg_check("destination_ip", "10.0.0.1")` | only packets to 10.0.0.1 |
