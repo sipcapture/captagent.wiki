@@ -2,9 +2,9 @@
 
 This section provides guidance to download the latest code from our repository and compile it on your system.
 
-Captagent since version 6.2+ requires ```libuv``` 
+Captagent 6.2+ requires ```libuv``` 
 
-If your system don't have it in the default repositories, please install from our 
+If your system does not provide ```libuv``` and ```libuv-dev```, please install from our 
 [git](https://github.com/sipcapture/captagent/raw/master/dependency/] or compile it from [source]( https://github.com/libuv/libuv/releases)
 
 #### Requirements
