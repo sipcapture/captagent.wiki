@@ -6,11 +6,11 @@ Work in Progress!
 
 #### Debian
 ```
-apt-get install -y libgcrypt20
+apt-get install -y libgcrypt20 libssl-dev
 ```
 #### CentOS
 ```
-yum install -y libgcrypt20
+yum install -y libgcrypt20 libssl-dev
 ```
 
 ### Configuration
