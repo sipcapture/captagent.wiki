@@ -6,11 +6,11 @@ Work in Progress!
 
 #### Debian
 ```
-apt-get install -y ...
+apt-get install -y libgcrypt20
 ```
 #### CentOS
 ```
-yum install -y ...
+yum install -y libgcrypt20
 ```
 
 ### Configuration
