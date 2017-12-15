@@ -4,6 +4,7 @@ Work in Progress!
 
 Supports:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
+* RSA_PKCS1_PADDING
 
 ### Installation
 
