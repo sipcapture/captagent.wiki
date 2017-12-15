@@ -4,12 +4,11 @@ Work in Progress!
 
 ### Installation
 
-
 #### Debian
 ```
-apt-get install -y
+apt-get install -y ...
 ```
 #### CentOS
 ```
-yum install -y
+yum install -y ...
 ```
