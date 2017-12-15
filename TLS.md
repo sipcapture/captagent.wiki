@@ -10,11 +10,7 @@ Supports:
 
 #### Debian
 ```
-apt-get install -y libgcrypt20 libssl-dev
-```
-#### CentOS
-```
-yum install -y libgcrypt20 libssl-dev
+apt-get install -y libgcrypt20 libgcrypt-dev libssl-dev
 ```
 
 ### Configuration
