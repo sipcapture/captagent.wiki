@@ -1,8 +1,9 @@
 ## Captagent TLS
+When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic. Internally, the master-secret exchange is captured and dissected to passively regenerate the required keys.
 
-Work in Progress!
+*WARNING! Work in Progress!*
 
-Supports:
+##### Currently Supports:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
 * RSA_PKCS1_PADDING
 
