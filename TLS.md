@@ -1,7 +1,8 @@
 ## Captagent TLS
 When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic in real-time. 
 
-*WARNING! This is a work in Progress!*
+#WARNING!
+*This is a work in Progress! Issues must be raised w/ full details + PCAP to reproduce.*
 
 ### How
 Internally, the master-secret exchange is captured, dissected and leveraged to passively regenerate the required keys, so the feature can only be applied to scenarios including the full client-server handshake.
