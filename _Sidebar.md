@@ -1,6 +1,7 @@
 * [Home](https://github.com/sipcapture/captagent/wiki)
 * [Architecture](https://github.com/sipcapture/captagent/wiki/About)
 * [Installation](https://github.com/sipcapture/captagent/wiki/Installation)
+* [Init Scripts](https://github.com/sipcapture/captagent/wiki/Init-scripts)
 * [Configuration](https://github.com/sipcapture/captagent/wiki/Configuration)
     * [Socket Modules](https://github.com/sipcapture/captagent/wiki/Socket-Modules)
     * [Transport Modules](https://github.com/sipcapture/captagent/wiki/Transport-Modules)
@@ -8,5 +9,4 @@
     * [Capture Plans](https://github.com/sipcapture/captagent/wiki/Capture-Plans)
         * [SIP + RTCP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP)
         * [NAT SDP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP#nat)
-* [Init](https://github.com/sipcapture/captagent/wiki/Init-scripts)
   
