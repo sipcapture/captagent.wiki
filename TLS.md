@@ -1,5 +1,8 @@
 ## Captagent TLS
-When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic. Internally, the master-secret exchange is captured and dissected to passively regenerate the required keys, so the feature can only be applied to scenarios including the full client-server handshake.
+When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic. 
+
+### How
+Internally, the master-secret exchange is captured, dissected and leveraged to passively regenerate the required keys, so the feature can only be applied to scenarios including the full client-server handshake.
 
 *WARNING! Work in Progress!*
 
