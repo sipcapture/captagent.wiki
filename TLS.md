@@ -1,5 +1,5 @@
 ## Captagent TLS
-When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic. 
+When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic in real-time. 
 
 *WARNING! This is a work in Progress!*
 
@@ -8,7 +8,10 @@ Internally, the master-secret exchange is captured, dissected and leveraged to p
 
 ##### Currently Supports:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
-* RSA_PKCS1_PADDING
+  * RSA_PKCS1_PADDING
+
+##### NEVER Supported:
+* TLS_DH* (Diffie-Hellman)
 
 ### Requirements
 
