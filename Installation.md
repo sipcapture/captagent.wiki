@@ -60,6 +60,12 @@ To compile and enable SSL features, please install the additional requirements a
 
 --------------
 
+#### TLS Support (experimental)
+
+To compile and enable TLS decryption features, please check the dedicated Wiki page.
+
+--------------
+
 
 Congratulations! You just installed your first basic instance of CaptAgent 6!
   
