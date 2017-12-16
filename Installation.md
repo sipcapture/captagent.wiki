@@ -1,4 +1,4 @@
-# CaptAgent 6: Installation
+# Installation
 
 This section provides guidance to download the latest code from our repository and compile it on your system.
 
