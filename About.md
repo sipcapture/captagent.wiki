@@ -3,6 +3,7 @@ CaptAgent has been around for a while and went through several redesign phases.
 
 The current version (6) has been completely redesigned from the ground up and ships with new internal architecture expanding its performance range and core capabilities to handle more network protocols, the ability to relay and aggregate traffic for remote agents, parse and handle RTCP-XR and RTP statistics, RPC centralized control and much more in a modular architecture.
 
+## Internal Architecture
 ##### Sockets, Pipes and Plans
 
 Captagent 6 features a fully modular design enabling users to design and program their packet capture and processing logic, leveraging specialized functionality provided on-demand via loadable dynamic modules.
