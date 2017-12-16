@@ -2,12 +2,15 @@
 
 This section provides guidance to download the latest code from our repository and compile it on your system.
 
-Captagent 6.2+ requires ```libuv``` 
 
-If your system does not provide ```libuv``` and ```libuv-dev```, please install from our 
+### Requirements
+
+* Captagent 6.2+ requires ```libuv``` 
+
+    If your system does not provide ```libuv``` and ```libuv-dev```, please install from our 
 [git](https://github.com/sipcapture/captagent/raw/master/dependency/] or compile it from [source]( https://github.com/libuv/libuv/releases)
 
-#### Requirements
+##### Operating Systems
 ###### Debian 8 (jessie):
 ```
 apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison libuv-dev
