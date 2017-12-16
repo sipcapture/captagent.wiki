@@ -8,11 +8,11 @@ If your system does not provide ```libuv``` and ```libuv-dev```, please install 
 [git](https://github.com/sipcapture/captagent/raw/master/dependency/] or compile it from [source]( https://github.com/libuv/libuv/releases)
 
 #### Requirements
-Debian 8 (jessie):
+###### Debian 8 (jessie):
 ```
 apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison libuv-dev
 ```
-Debian 7 (wheezy):
+###### Debian 7 (wheezy):
 ```
 wget https://github.com/sipcapture/captagent/raw/master/dependency/debian/wheezy/libuv_1.8.0-2_amd64.deb
 dpkg -i libuv_1.8.0-2_amd64.deb
@@ -21,19 +21,21 @@ apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex biso
 
 ```
 
-CentOS 7:
+###### CentOS 7:
 ```
 yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison libuv-devel flex
 ```
 
-CentOS 6:
+###### CentOS 6:
 ```
 rpm -i https://github.com/sipcapture/captagent/raw/master/dependency/centos/6/libuv-1.8.0-1.el6.x86_64.rpm
 rpm -i https://github.com/sipcapture/captagent/raw/master/dependency/centos/6/libuv-devel-1.8.0-1.el6.x86_64.rpm
 yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison flex
 ```
 
-#### Clone & Compile
+
+
+### Clone & Compile
 ```
   cd /usr/src
   git clone https://github.com/sipcapture/captagent.git captagent
@@ -43,8 +45,6 @@ yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtoo
   make && make install
 ```
 
-
---------------
 #### Build Options
 | Name        | Configure Flag       | Libraries           |
 |---          |---                   |---                  |
