@@ -1,5 +1,5 @@
 * [Home](https://github.com/sipcapture/captagent/wiki)
-* [About CaptAgent 6](https://github.com/sipcapture/captagent/wiki/About)
+* [About](https://github.com/sipcapture/captagent/wiki/About)
 * [Installation](https://github.com/sipcapture/captagent/wiki/Installation)
 * [Configuration](https://github.com/sipcapture/captagent/wiki/Configuration)
     * [Socket Modules](https://github.com/sipcapture/captagent/wiki/Socket-Modules)
