@@ -25,7 +25,7 @@ apt-get install -y libgcrypt20 libgcrypt-dev libssl-dev
 ### Compile & Install
 ```
 ./build.sh
-./configure --enable-tls
+./configure --enable-tls --enable-ssl
 make && sudo make install
 ```
 
