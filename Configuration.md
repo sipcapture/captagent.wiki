@@ -1,4 +1,4 @@
-# CaptAgent: Configuration
+## CaptAgent: Configuration
 
 This section provides guidance to configure Captagent and its core modules on your system.
 
