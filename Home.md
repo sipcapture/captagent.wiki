@@ -1,4 +1,5 @@
-![Logo](http://i.imgur.com/3kEIR.png)
+<img src="http://i.imgur.com/3kEIR.png" width=100 />
+#CaptAgent
 
 ### Documentation
 Our Wiki is the main documentation source - Please check back often for updates!
