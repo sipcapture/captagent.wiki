@@ -13,7 +13,6 @@ Supports:
 apt-get install -y libgcrypt20 libgcrypt-dev libssl-dev
 ```
 ```
-git clone https://github.com/sipcapture/captagent && cd captagent
 ./build.sh
 ./configure --enable-tls
 make && sudo make install
