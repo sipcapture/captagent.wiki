@@ -43,20 +43,17 @@ yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtoo
   make && make install
 ```
 
+
 --------------
-
-#### SSL Support
-
-To compile and enable SSL features, please install the additional requirements and reconfigure:
-* Debian
-    apt-get -y install openssl libssl-dev
-* CentOS
-    yum -y install openssl-devel
-
-```
-./configure --enable-ssl 
-  make && make install
-```
+#### Build Options
+| Name        | Configure Flag       | Libraries           |
+|---          |---                   |---                  |
+| Compression | --enable-compression |                     |
+| Compression | --enable-ipv6        |                     |
+| PCRE        | --enable-pcre        | libpcre             |
+| SSL Support | --enable-ssl         | openssl             |
+| TLS Support | --enable-tls         | libgcrypt20 openssl |
+| Redis       | --enable-redis       | libhiredis          |
 
 --------------
 
