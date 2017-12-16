@@ -4,7 +4,7 @@ This section provides guidance to configure Captagent and its core modules on yo
 
 #### Configuration Logic
 
-Understanding of CaptAgent 6 configuration logic and structure is key - read this section carefully!
+Understanding of CaptAgent configuration structure is key - read [this](https://github.com/sipcapture/captagent/wiki/About#sockets-pipes-and-plans) section carefully!
 
 
 -------------
