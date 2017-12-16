@@ -6,12 +6,14 @@ Supports:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
 * RSA_PKCS1_PADDING
 
-### Installation
+### Requirements
 
 #### Debian
 ```
 apt-get install -y libgcrypt20 libgcrypt-dev libssl-dev
 ```
+
+### Compile & Install
 ```
 ./build.sh
 ./configure --enable-tls
