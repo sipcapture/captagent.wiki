@@ -14,6 +14,8 @@ Internally, the master-secret exchange is captured, dissected and leveraged to p
 ##### IMPOSSIBLE:
 * TLS_DH* (Diffie-Hellman)
 
+-------------
+
 ### Requirements
 
 #### Debian
@@ -28,7 +30,7 @@ apt-get install -y libgcrypt20 libgcrypt-dev libssl-dev
 make && sudo make install
 ```
 
-### Configuration
+### Configure
 #### protocol_tcp
 Configure the full path to the required ```private-key``` to decrypt RSA/TLS traffic:
 ```
