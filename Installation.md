@@ -1,4 +1,4 @@
-# CaptAgent: Installation
+## CaptAgent: Installation
 
 This section provides guidance to download the latest code from our repository and compile it on your system.
 
