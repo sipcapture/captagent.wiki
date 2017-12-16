@@ -6,5 +6,7 @@
     * [Transport Modules](https://github.com/sipcapture/captagent/wiki/Transport-Modules)
     * [Protocol Modules](https://github.com/sipcapture/captagent/wiki/Protocol-Modules)
     * [Capture Plans](https://github.com/sipcapture/captagent/wiki/Capture-Plans)
-        * [SIP/SDP+RTCP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP)
+        * [SIP + RTCP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP)
+        * [NAT SDP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP#nat)
 * [Init](https://github.com/sipcapture/captagent/wiki/Init-scripts)
+  
