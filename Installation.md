@@ -52,11 +52,12 @@ yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtoo
 | Name        | Configure Flag       | Libraries           |
 |---          |---                   |---                  |
 | HEP Compression | --enable-compression |                     |
-| IPv6 Support | --enable-ipv6        |                     |
-| PCRE Support | --enable-pcre        | libpcre             |
-| SSL Support  | --enable-ssl         | openssl             |
-| TLS Support  | --enable-tls         | libgcrypt20 openssl |
-| Redis        | --enable-redis       | libhiredis          |
+| IPv6 Support  | --enable-ipv6        |                     |
+| PCRE Support  | --enable-pcre        | libpcre             |
+| SSL Support   | --enable-ssl         | openssl             |
+| TLS Support   | --enable-tls         | libgcrypt20 openssl |
+| MySQL Support | --enable-mysql       | libmysqlclient      |
+| Redis Support | --enable-redis       | libhiredis          |
 
 --------------
 
