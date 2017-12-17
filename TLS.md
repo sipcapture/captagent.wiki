@@ -19,7 +19,7 @@ Internally, the master-secret exchanges are captured, dissected and leveraged to
 
 #### Debian
 ```
-apt-get install -y libgcrypt20 libgcrypt-dev libssl-dev
+apt-get install -y libgcrypt20 libgcrypt20-dev libssl-dev
 ```
 
 ### Compile & Install
