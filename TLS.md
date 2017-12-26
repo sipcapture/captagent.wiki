@@ -4,18 +4,20 @@
 ## Captagent TLS
 When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic in real-time. 
 
-Internally, the master-secret exchanges are captured, dissected and leveraged to passively regenerate the required decryption keys. Decryption can only be attempted for scenarios including the full client-server handshake _(to be extended)_
+Internally, the master-secret exchanges are captured, dissected and leveraged to passively regenerate the required decryption keys. Decryption can only be attempted for scenarios including the full client-server handshake _(chapter to be extended)_
 
 ##### SUPPORTED:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
   * RSA_PKCS1_PADDING
 
-##### UNSUPPORTED:
+##### UNSUPPORTABLE:
 * TLS_DH* (Diffie-Hellman)
 
 -------------
 
 ### Requirements
+
+* RSA PRIVATE KEY
 
 #### Debian
 ```
@@ -39,8 +41,8 @@ Configure the full path to the required ```private-key``` to decrypt RSA/TLS tra
     <profile name="proto_tcp" description="TCP PROTO" enable="true" serial="2014010402">
       <settings>
 	<param name="flow-timeout" value="180"/>
-	<!-- the value of private key refers to the absolute path of the key (used for decription) -->
-	<param name="private-key-path" value="/path/to/pvt.key"/>
+	<!-- the value of private key refers to the absolute path of the private key (used for decryption) -->
+	<param name="private-key-path" value="/path/to/cakey.pem"/>
       </settings>
     </profile>
   </module>
