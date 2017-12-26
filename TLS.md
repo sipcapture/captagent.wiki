@@ -4,7 +4,13 @@
 ## Captagent TLS
 When provided with the appropriate keying material, the TCP protocol module can attempt decryption TLS  connections and display the application data traffic in real-time. 
 
-Internally, the master-secret exchanges are captured, dissected and leveraged to passively regenerate the required decryption keys. Decryption can only be attempted for scenarios including the full client-server handshake _(chapter to be extended)_
+##### How decryption work 
+Internally, the work is divided to resolve the _asymmetric_ and _symmetric_ encryption.
+1. The _encrypted pre-master secret_ is captured during the key exchange between Client and Server, and decrypted to obtain a **Pre-Master Secret (PMS)**.
+2. With the _PMS_ is recreated the **Master Secret (MS)**, used for the symmetric encryption of the keys. The _MS_ is necessary to build the _keys block_, that is dissected and leveraged to regenerate the required decryption keys used in the asymmetric part of the encryption. 
+3. These keys (**MACs** or **IVs**, and **Write** keys) perform the final decryption of the _real_ data.
+
+Decryption can only be attempted for scenarios including the full client-server handshake.
 
 ##### SUPPORTED:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
@@ -52,3 +58,6 @@ Configure the full path to the required ```private-key``` to decrypt RSA/TLS tra
 
 ### Dev Demo
 Development [demo setup](https://github.com/lmangani/docker-opensips-hepclient/tree/tls) leverages the default [OpenSIPS rootCA](https://github.com/OpenSIPS/opensips/tree/master/etc/tls/rootCA).
+
+##### TODO
+For a complete scenarios it will be desirable to have other supported cipher suites for the RSA family
