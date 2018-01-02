@@ -85,3 +85,7 @@ Development [demo setup](https://github.com/lmangani/docker-opensips-hepclient/t
 
 ##### TODO
 For a complete scenarios it will be desirable to have other supported cipher suites for the RSA family
+
+### Troubleshooting
+The code is relatively fresh and might be impacted by TCP reassembly and many other challenging scenarios requiring fine-tuning. If your traffic is not decoded or you receive TLS parsing errors for traffic you can decode with Wireshark, please open and issue w/ full details + PCAP to reproduce.
+
