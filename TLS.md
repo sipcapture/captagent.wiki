@@ -83,8 +83,6 @@ That's all!
 ### Dev Demo
 Development [demo setup](https://github.com/lmangani/docker-opensips-hepclient/tree/tls) leverages the default [OpenSIPS rootCA](https://github.com/OpenSIPS/opensips/tree/master/etc/tls/rootCA).
 
-)
-
 ##### TODO
 For a complete scenarios it will be desirable to have other supported cipher suites for the RSA family
 
