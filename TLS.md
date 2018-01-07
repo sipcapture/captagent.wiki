@@ -81,7 +81,8 @@ Configure ```protocol_tcp``` with the full path to the required ```private-key``
 That's all!
 
 ### Dev Demo
-Development [demo setup](https://github.com/lmangani/docker-opensips-hepclient/tree/tls) leverages the default [OpenSIPS rootCA](https://github.com/OpenSIPS/opensips/tree/master/etc/tls/rootCA). A ZIP file with a sample PCAP and KEY is also [available]([tlstest.zip](https://github.com/sipcapture/captagent/files/1610226/tlstest.zip)
+Development [demo setup](https://github.com/lmangani/docker-opensips-hepclient/tree/tls) leverages the default [OpenSIPS rootCA](https://github.com/OpenSIPS/opensips/tree/master/etc/tls/rootCA). A ZIP file with a sample PCAP and KEY is also provided: [tlstest.zip](https://github.com/sipcapture/captagent/files/1610226/tlstest.zip)
+
 )
 
 ##### TODO
