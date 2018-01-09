@@ -13,7 +13,7 @@ This section provides guidance to download the latest code from our repository a
 ##### Operating Systems
 ###### Debian 8 (jessie):
 ```
-apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison libuv-dev
+apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison libuv-dev libgcrypt11-dev
 ```
 ###### Debian 7 (wheezy):
 ```
