@@ -38,11 +38,13 @@ make && sudo make install
 ```
 
 ### Configure
-#### captagent
+
+#### captagent.xml
 Enable loading for ```protocol_tcp``` in the modules section:
 ```
             <load module="protocol_tcp" register="local"/>
 ```
+Remember to put `<load module="protocol_tcp" register="local"/>` **before** `<load module="socket_pcap" register="local"/>` in order to activate the protocol functions in the correct way.
 
 #### socket_pcap
 Configure ```socket_pcap``` and enable the TLS profile block using the proper port or portrange:
@@ -77,8 +79,8 @@ Configure ```protocol_tcp``` with the full path to the required ```private-key``
   </module>
 </document>
 ```
-####
-That's all!
+
+_That's all!_
 
 ### Dev Demo
 Development [demo setup](https://github.com/lmangani/docker-opensips-hepclient/tree/tls) leverages the default [OpenSIPS rootCA](https://github.com/OpenSIPS/opensips/tree/master/etc/tls/rootCA).
