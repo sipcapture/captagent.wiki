@@ -8,7 +8,7 @@ This section provides guidance to download the latest code from our repository a
 * Captagent 6.2+ requires ```libuv``` 
 
     If your system does not provide ```libuv``` and ```libuv-dev```, please install from our 
-[git](https://github.com/sipcapture/captagent/raw/master/dependency/] or compile it from [source]( https://github.com/libuv/libuv/releases)
+[repository](https://github.com/sipcapture/captagent/tree/master/dependency) or compile it from [source]( https://github.com/libuv/libuv/releases)
 
 ##### Operating Systems
 ###### Debian 8 (jessie):
