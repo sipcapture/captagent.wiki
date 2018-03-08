@@ -14,6 +14,8 @@ Decryption can only be attempted for scenarios including the full client-server 
 
 ##### SUPPORTED:
 * TLS_RSA_WITH_AES_256_GCM_SHA384
+* TLS_RSA_WITH_AES_128_GCM_SHA256
+
   * RSA_PKCS1_PADDING
 
 ##### UNSUPPORTABLE:
