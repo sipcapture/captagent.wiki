@@ -26,6 +26,8 @@ Decryption can only be attempted for scenarios including the full client-server 
 ### Requirements
 
 * RSA PRIVATE KEY
+* libssl
+* libgcrypt 1.8 or higher
 
 #### Debian
 ```
