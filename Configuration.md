@@ -30,6 +30,7 @@ captureplans/
 protocol_rtcp.xml
 protocol_sip.xml
 protocol_rtcpxr.xml
+protocol_diameter.xml
 socket_pcap.xml
 socket_tzsp.xml
 socket_collector.xml
