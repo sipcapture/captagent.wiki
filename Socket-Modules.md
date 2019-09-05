@@ -10,6 +10,7 @@ Within each socket, multiple profiles can be defined and configured as pipelines
 		<param name="dev" value="eth0"/>
 		<param name="promisc" value="true"/>
 		<param name="reasm" value="false"/>
+                <param name="websocket-detection" value="false"/>
 		<param name="tcpdefrag" value="false"/>
 		<param name="capture-plan" value="sip_capture_plan.cfg"/>
 		<param name="filter">
@@ -34,4 +35,10 @@ When capturing GRE Encapsulated traffic
                     <value>proto GRE and len > 50</value>
                 </param>
                 <param name="erspan" value="false"/>
+```
+
+### Websocket encapsulation layer
+Sometimes WebSocket subprotocol it is used as a reliable transport mechanism between Session Initiation Protocol (SIP) entities to enable use of SIP in web-oriented deployments. Captagent provide additional parsing for Websocket layer on TCP by enable the `websocket-detection` param (default is false)
+```
+   <param name="websocket-detection" value="true"/>
 ```
