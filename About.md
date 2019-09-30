@@ -77,4 +77,5 @@ The capture-plan can access all functions provided by the loaded modules globall
 * LUA scripting (JITLua) (experimental)
 * V7 Javascripting sandbox (experimental)
 * SIPFIX Support (experimental)
+* Websocket encapsulation support
 
