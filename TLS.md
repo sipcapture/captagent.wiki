@@ -51,7 +51,7 @@ Enable loading for ```protocol_tls``` under `/usr/local/captagent/etc/captagent/
             <load module="socket_pcap" register="local"/>
            [...]
 ```
-Remember to put `<load module="protocol_tcp" register="local"/>` **before** `<load module="socket_pcap" register="local"/>` in order to activate the protocol functions in the correct way.
+Remember to put `<load module="protocol_tls" register="local"/>` **before** `<load module="socket_pcap" register="local"/>` in order to activate the protocol functions in the correct way.
 
 #### socket_pcap
 Configure ```socket_pcap``` and enable the TLS profile block using the proper port or portrange:
