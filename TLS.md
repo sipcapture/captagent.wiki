@@ -44,9 +44,12 @@ make && sudo make install
 ### Configure
 
 #### captagent.xml
-Enable loading for ```protocol_tcp``` in the modules section:
+Enable loading for ```protocol_tls``` under `captagent.xml`
 ```
-            <load module="protocol_tls" register="local"/>
+           [...]
+            <load module="protocol_tls" register="local"/>    <---- our module
+            <load module="socket_pcap" register="local"/>
+           [...]
 ```
 Remember to put `<load module="protocol_tcp" register="local"/>` **before** `<load module="socket_pcap" register="local"/>` in order to activate the protocol functions in the correct way.
 
