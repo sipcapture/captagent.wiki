@@ -44,7 +44,7 @@ make && sudo make install
 ### Configure
 
 #### captagent.xml
-Enable loading for ```protocol_tls``` under `captagent.xml`
+Enable loading for ```protocol_tls``` under `/usr/local/captagent/etc/captagent/captagent.xml`
 ```
            [...]
             <load module="protocol_tls" register="local"/>    <---- our module
