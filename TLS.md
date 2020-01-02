@@ -46,7 +46,7 @@ make && sudo make install
 #### captagent.xml
 Enable loading for ```protocol_tcp``` in the modules section:
 ```
-            <load module="protocol_tcp" register="local"/>
+            <load module="protocol_tls" register="local"/>
 ```
 Remember to put `<load module="protocol_tcp" register="local"/>` **before** `<load module="socket_pcap" register="local"/>` in order to activate the protocol functions in the correct way.
 
@@ -67,13 +67,13 @@ Configure ```socket_pcap``` and enable the TLS profile block using the proper po
 	</profile>
 ```
 
-#### protocol_tcp
-Configure ```protocol_tcp``` with the full path to the required ```private-key``` to decrypt RSA/TLS traffic:
+#### protocol_tls
+Configure ```protocol_tls``` with the full path to the required ```private-key``` to decrypt RSA/TLS traffic:
 ```
 <?xml version="1.0"?>
 <document type="captagent_module/xml">
-  <module name="protocol_tcp" description="TCP Protocol" serial="2014010402">
-    <profile name="proto_tcp" description="TCP PROTO" enable="true" serial="2014010402">
+  <module name="protocol_tls" description="TLS Protocol" serial="2014010402">
+    <profile name="proto_tls" description="TLS PROTO" enable="true" serial="2014010402">
       <settings>
 	<param name="flow-timeout" value="180"/>
 	<!-- the value of private key refers to the absolute path of the private key (used for decryption) -->
