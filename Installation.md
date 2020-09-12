@@ -38,7 +38,7 @@ yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtoo
 ```
 rpm -i https://github.com/sipcapture/captagent/raw/master/dependency/centos/6/libuv-1.8.0-1.el6.x86_64.rpm
 rpm -i https://github.com/sipcapture/captagent/raw/master/dependency/centos/6/libuv-devel-1.8.0-1.el6.x86_64.rpm
-yum -y install json-c-devel expat-devel libpcap-devel flex-devel automake libtool bison flex
+yum -y install json-c-devel expat-devel libpcap-devel pcre-devel flex-devel automake libtool bison flex
 ```
 
 
