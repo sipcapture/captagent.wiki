@@ -13,19 +13,19 @@ This section provides guidance to download the latest code from our repository a
 ##### Operating Systems
 ###### Debian 9 (stretch):
 ```
-apt-get install libexpat1-dev libpcap-dev libjson-c-dev libtool automake flex bison libgcrypt11-dev libuv1-dev libpcre3-dev
+apt-get install libexpat1-dev libpcap-dev libjson-c-dev libtool automake flex bison libgcrypt11-dev libuv1-dev libpcre3-dev flex-devel
 
 ```
 ###### Debian 8 (jessie):
 ```
-apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison libuv-dev libgcrypt11-dev
+apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison libuv-dev libgcrypt11-dev flex-devel
 ```
 ###### Debian 7 (wheezy):
 ```
 wget https://github.com/sipcapture/captagent/raw/master/dependency/debian/wheezy/libuv_1.8.0-2_amd64.deb
 dpkg -i libuv_1.8.0-2_amd64.deb
 
-apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison
+apt-get install libexpat-dev libpcap-dev libjson0-dev libtool automake flex bison flex-devel
 
 ```
 
