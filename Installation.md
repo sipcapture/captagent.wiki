@@ -13,7 +13,7 @@ This section provides guidance to download the latest code from our repository a
 ##### Operating Systems
 ###### Debian 10 (buster):
 ```
-apt-get install libexpat1-dev libpcap-dev libjson-c-dev libtool automake flex bison libgcrypt-dev libuv1-dev libpcre3-dev libfl-dev
+apt-get install libexpat-dev libpcap-dev libjson-c-dev libtool automake flex bison libgcrypt-dev libuv1-dev libpcre3-dev libfl-dev
 
 ```
 ###### Debian 9 (stretch):
