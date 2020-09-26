@@ -11,6 +11,11 @@ This section provides guidance to download the latest code from our repository a
 [repository](https://github.com/sipcapture/captagent/tree/master/dependency) or compile it from [source]( https://github.com/libuv/libuv/releases)
 
 ##### Operating Systems
+###### Debian 10 (buster):
+```
+apt-get install libexpat1-dev libpcap-dev libjson-c-dev libtool automake flex bison libgcrypt20-dev libuv1-dev libpcre3-dev libfl-dev
+
+```
 ###### Debian 9 (stretch):
 ```
 apt-get install libexpat1-dev libpcap-dev libjson-c-dev libtool automake flex bison libgcrypt11-dev libuv1-dev libpcre3-dev libfl-dev
