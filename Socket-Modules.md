@@ -12,6 +12,7 @@ Within each socket, multiple profiles can be defined and configured as pipelines
 		<param name="reasm" value="false"/>
                 <param name="websocket-detection" value="false"/>
 		<param name="tcpdefrag" value="false"/>
+                <!-- <param name="capture-filter" value="ip_to_ip"/> -->
 		<param name="capture-plan" value="sip_capture_plan.cfg"/>
 		<param name="filter">
 		    <value>portrange 5060-5091</value>
@@ -22,23 +23,39 @@ Within each socket, multiple profiles can be defined and configured as pipelines
 ### ERSPAN Example
 When capturing ERSPAN Encapsulated traffic
 ```
-                <param name="filter">
-                    <value>portrange 5060-5091</value>
-                </param>
-                <param name="erspan" value="true"/>
+    <param name="erspan" value="true"/>
+    <param name="filter">
+       <value>portrange 5060-5091</value>
+    </param>
 ```
 
 ### GRE Example
 When capturing GRE Encapsulated traffic
 ```
-                <param name="filter">
-                    <value>proto GRE and len > 50</value>
-                </param>
-                <param name="erspan" value="false"/>
+   <param name="erspan" value="false"/>
+   <param name="filter">
+        <value>proto GRE and len > 50</value>
+   </param>
 ```
 
 ### Websocket encapsulation layer
-Sometimes WebSocket subprotocol it is used as a reliable transport mechanism between Session Initiation Protocol (SIP) entities to enable use of SIP in web-oriented deployments. Captagent provide additional parsing for Websocket layer on TCP by enable the `websocket-detection` param (default is false)
+Sometimes WebSocket subprotocol it is used as a reliable transport mechanism between Session Initiation Protocol (SIP) entities to enable use of SIP in web-oriented deployments. 
+
+Captagent provide additional parsing for Websocket layer on TCP by enable the `websocket-detection` param (default is false)
 ```
    <param name="websocket-detection" value="true"/>
+```
+
+### IP-to-IP encapsulation layer
+`IP-to-IP` is an IP tunneling protocol that encapsulates one IP packet in another IP packet. To encapsulate an IP packet in another IP packet, an outer header is added with source IP, the entry point of the tunnel, and the destination IP, the exit point of the tunnel.
+
+Captagent now has the possibility to check and correctly parse this tunnel by adding a new `capture-filter`:
+```
+   <param name="capture-filter" value="ip_to_ip"/>
+```
+This filter perform also the internal check on portrange 5060-5090, so in the BPF filter you can simply add this
+```
+   <param name="filter">
+       <value>ip</value>
+   </param>
 ```
