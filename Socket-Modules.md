@@ -49,7 +49,7 @@ Captagent provide additional parsing for Websocket layer on TCP by enable the `w
 ### IP-to-IP encapsulation layer
 `IP-to-IP` is an IP tunneling protocol that encapsulates one IP packet in another IP packet. To encapsulate an IP packet in another IP packet, an outer header is added with source IP, the entry point of the tunnel, and the destination IP, the exit point of the tunnel.
 
-Captagent now has the possibility to check and correctly parse this tunnel by adding a new `capture-filter`:
+Captagent now has the possibility to check and correctly parse this tunnel by adding a new `capture-filter` on portrange `5060-590`:
 ```
    <param name="capture-filter" value="ip_to_ip"/>
 ```
