@@ -20,22 +20,13 @@ Within each socket, multiple profiles can be defined and configured as pipelines
 	    </settings>
 	</profile>
 ```
-### ERSPAN Example
-When capturing ERSPAN Encapsulated traffic
+### GRE-ERSPAN Example
+When capturing GRE-ERSPAN Encapsulated traffic this needs to be setup
 ```
     <param name="erspan" value="true"/>
     <param name="filter">
-       <value>portrange 5060-5091</value>
+       <value>proto GRE and len > 50</value>
     </param>
-```
-
-### GRE Example
-When capturing GRE Encapsulated traffic
-```
-   <param name="erspan" value="false"/>
-   <param name="filter">
-        <value>proto GRE and len > 50</value>
-   </param>
 ```
 
 ### Websocket encapsulation layer
