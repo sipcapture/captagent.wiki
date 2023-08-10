@@ -13,9 +13,9 @@ Understanding of CaptAgent configuration structure is key - read [this](https://
 
 The following are the default file locations _(unless otherwise specified during configuration)_:
 
-* Configuration: ```/usr/local/etc/captagent```
-* Capture Plans: ```/usr/local/etc/captagent/captureplans```
-* Modules: ```/usr/local/lib/captagent/modules```
+* Configuration: ```/usr/local/captagent/etc```
+* Capture Plans: ```/usr/local/captagent/etc/captureplans```
+* Modules: ```/usr/local/captagent/lib/modules```
 
 
 ##### Configuration tree
