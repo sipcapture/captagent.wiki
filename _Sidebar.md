@@ -12,3 +12,5 @@
     * [Capture Plans](https://github.com/sipcapture/captagent/wiki/Capture-Plans)
         * [SIP + RTCP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP)
         * [NAT SDP](https://github.com/sipcapture/captagent/wiki/Capture-Plans-RTCP#nat)
+    * [SIP header filtering](https://github.com/sipcapture/captagent/wiki/SIP-Header-Filtering)
+
